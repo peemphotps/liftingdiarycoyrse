@@ -1,0 +1,29 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: LiftDiary
+    - generic [ref=e4]:
+      - button "Sign in" [ref=e5] [cursor=pointer]
+      - button "Get started" [ref=e6] [cursor=pointer]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Training Log
+          - heading "Dashboard" [level=1] [ref=e13]
+        - generic [ref=e14]:
+          - generic [ref=e15]: Date
+          - button "17th Apr 2026" [ref=e16]:
+            - img
+            - text: 17th Apr 2026
+      - generic [ref=e17]:
+        - generic [ref=e18]: 0sessions
+        - generic [ref=e19]: "|"
+        - generic [ref=e20]: 0exercises
+        - generic [ref=e21]: "|"
+        - generic [ref=e22]: 0sets
+    - generic [ref=e24]:
+      - img [ref=e26]
+      - paragraph [ref=e32]: No workouts logged
+      - paragraph [ref=e33]: Nothing recorded for 17th Apr 2026.
+  - button "Open Next.js Dev Tools" [ref=e39] [cursor=pointer]:
+    - img [ref=e40]

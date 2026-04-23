@@ -4,6 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 @AGENTS.md
 
+## IMPORTANT: Documentation First
+
+**Before writing any code, always check the `/docs` directory for relevant documentation.** The `/docs` directory contains project-specific guides, API references, and conventions that take precedence over general knowledge. Read the applicable doc(s) before generating any code.
+
 ## Commands
 
 ```bash
